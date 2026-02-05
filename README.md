@@ -189,7 +189,7 @@ La tabla `fac_ordenes` se conecta en Looker Studio para construir un dashboard c
   - horas reportadas por responsable
 
 📌 **Inserta aquí:** imagen del dashboard  
-![Dashboard](./images/dashboard.png)
+![Dashboard](./Images/dashboard.png)
 
 📌 Ver dashboard en Looker Studio:
 [Link](https://lookerstudio.google.com/reporting/9cf84ee0-b370-4d30-be66-e0f866a84cdb)
