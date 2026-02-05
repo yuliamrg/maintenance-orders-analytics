@@ -187,8 +187,7 @@ La tabla `fac_ordenes` se conecta en Looker Studio para construir un dashboard c
   - preventivo ejecutado vs no ejecutado
   - órdenes por tipo de solicitud (treemap)
   - horas reportadas por responsable
-
-📌 **Inserta aquí:** imagen del dashboard  
+ 
 ![Dashboard](./Images/dashboard.png)
 
 📌 Ver dashboard en Looker Studio:
